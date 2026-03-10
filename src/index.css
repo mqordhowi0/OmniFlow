@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tambahan sedikit untuk background default biar rapi */
+body {
+  background-color: #f3f4f6; /* Warna abu-abu sangat muda khas aplikasi */
+}
